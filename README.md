@@ -13,7 +13,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/maciasdav/InstaGlass?style=for-the-badge&labelColor=0d1117)](https://github.com/maciasdav/InstaGlass/releases)
 [![License](https://img.shields.io/github/license/maciasdav/InstaGlass?style=for-the-badge&labelColor=0d1117)](LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/maciasdav/InstaGlass/total?style=for-the-badge&labelColor=0d1117)](https://github.com/maciasdav/InstaGlass/releases)
+[![Downloads](https://img.shields.io/github/downloads/maciasdav/InstaGlass/total?style=for-the-badge&labelColor=0d1117&cacheSeconds=3600)](https://github.com/maciasdav/InstaGlass/releases)
 
 <br/>
 
