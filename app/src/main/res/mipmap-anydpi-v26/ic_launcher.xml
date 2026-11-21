@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo: el mismo logo a sangre (solo se ve en el efecto de paralaje del launcher). -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/instaglass_logo" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+</adaptive-icon>
