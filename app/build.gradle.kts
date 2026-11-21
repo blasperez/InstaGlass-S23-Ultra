@@ -25,14 +25,15 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.maciasdxv.igglass"
+        // LSPosed Modules Repo exige io.github.<usuario> sin dominio propio.
+        applicationId = "io.github.maciasdav.instaglass"
         // RuntimeShader / RenderEffect.createRuntimeShaderEffect requieren API 33.
         minSdk = 33
         targetSdk = 36
         // En CI salen del tag (v1.2.3 → 1.2.3) y de 100 + el número de ejecución,
         // para quedar siempre por encima de las compilaciones locales.
-        versionCode = providers.gradleProperty("versionCode").orNull?.toInt() ?: 101
-        versionName = providers.gradleProperty("versionName").orNull ?: "1.0.1"
+        versionCode = providers.gradleProperty("versionCode").orNull?.toInt() ?: 102
+        versionName = providers.gradleProperty("versionName").orNull ?: "1.0.2"
     }
 
     signingConfigs {
