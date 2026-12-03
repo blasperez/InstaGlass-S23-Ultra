@@ -33,6 +33,8 @@ class HookEntry : IXposedHookLoadPackage {
         safe("hook Activity.onResume") { hookOnResume() }
         safe("hook View.setLayoutParams") { hookSetLayoutParams() }
         safe("hook ViewGroup.measureChildWithMargins") { hookMeasureChildWithMargins() }
+        safe("hook del campo rápido de Reels") { ReelQuickComment.install() }
+        safe("hook de la barra de Historias") { StoryFooterInsets.install() }
         safe("hook View.onScrollChanged") { hookOnScrollChanged() }
         safe("hook SurfaceView") { hookSurfaceViews() }
     }

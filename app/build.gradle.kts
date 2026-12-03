@@ -48,6 +48,9 @@ android {
     }
 
     buildTypes {
+        debug {
+            applicationIdSuffix = ".commentfix"
+        }
         release {
             // R8 quita lo que no se usa de Compose y los iconos; el módulo se
             // conserva entero (ver proguard-rules.pro).
